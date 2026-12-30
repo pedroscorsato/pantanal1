@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pantanal: o pulso das águas | Ecossistemas inundáveis</title>
+  <meta name="description" content="Divulgação científica sobre o Pantanal: onde fica, como funciona o pulso de inundação, quem vive lá e o que o ameaça.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ===== NAVEGAÇÃO ===== -->
+<header class="topo">
+  <div class="progresso" aria-hidden="true"></div>
+  <nav class="nav" aria-label="Seções">
+    <a class="marca" href="#inicio">Pulso do Pantanal</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#geografia">Onde fica</a></li>
+      <li><a href="#paisagem">Paisagem</a></li>
+      <li><a href="#fatores">Fatores</a></li>
+      <li><a href="#vida">Vida</a></li>
+      <li><a href="#conservacao">Conservação</a></li>
+      <li><a href="#fontes">Fontes</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<!-- ===== 1. CAPA ===== -->
+<section id="inicio" class="hero">
+  <!-- Para usar uma foto: salve assets/hero.jpg e, no style.css, veja o comentário em .hero -->
+  <svg class="hero-arte" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="860" cy="130" r="70" fill="#F4B942"/>
+    <path d="M0 200 Q150 165 300 195 T600 190 T900 200 T1200 180 V320 H0Z" fill="#274b35"/>
+    <path d="M0 232 H1200 V320 H0Z" fill="#1d5b73"/>
+    <g stroke="#F4B942" stroke-width="4" stroke-linecap="round" opacity=".7">
+      <path d="M800 245h120M825 262h75M845 280h35"/>
+    </g>
+    <g fill="#14241a">
+      <path d="M160 232V120h7v112zM163 125q-45-25-62 8q35-10 62 0q-20-45-55-35q35 7 55 30q5-45 45-42q-30 15-42 40q38-20 57 8q-30-8-60-1z"/>
+      <path d="M235 232v-75h5v75zM237 160q-32-18-44 6q25-7 44 0q-12-32-38-25q25 5 38 21q4-32 32-30q-22 11-29 28q27-14 40 6q-21-6-43-1z"/>
+    </g>
+  </svg>
+  <div class="hero-texto">
+    <p class="kicker">Ecossistemas inundáveis · Brasil</p>
+    <h1>Pantanal: onde a água dita o ritmo da vida</h1>
+    <p class="sub">Todos os anos a planície enche e esvazia. Entender esse “pulso” é entender o Pantanal, e o que acontece quando ele falha.</p>
+    <a class="botao" href="#estacoes">Ver o ano passar</a>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="largura">
+    <h2>O que torna o Pantanal único?</h2>
+    <p class="lead">É uma imensa planície quase plana, cercada de terras altas, onde a água chega devagar e demora a sair. Campos, matas, lagoas e rios trocam de papel ao longo do ano, num ponto de encontro entre Cerrado, Amazônia, Mata Atlântica e Chaco.</p>
+    <ul class="numeros">
+      <li><strong>179 mil km²</strong>área aproximada em três países <a href="#r1">[1]</a></li>
+      <li><strong>2.000+</strong>espécies de plantas <a href="#r1">[1]</a></li>
+      <li><strong>580+</strong>espécies de aves <a href="#r1">[1]</a></li>
+      <li><strong>271</strong>espécies de peixes <a href="#r1">[1]</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== INTERATIVO: ESTAÇÕES ===== -->
+<section id="estacoes" class="secao escura">
+  <div class="largura">
+    <h2>Um ano no Pantanal</h2>
+    <p class="lead">Arraste o controle ou aperte “Tocar”. Depois compare com um ano sem cheia.</p>
+    <div class="palco">
+      <svg id="cena" viewBox="0 0 800 420" role="img" aria-labelledby="cena-titulo">
+        <title id="cena-titulo">Ilustração esquemática do nível da água na planície</title>
+        <rect width="800" height="420" fill="#cfe6ee"/>
+        <circle cx="690" cy="75" r="38" fill="#F4B942"/>
+        <!-- relevo: cordilheira à esquerda, campo, baía à direita -->
+        <path id="solo" d="M0 205 C80 185 150 190 215 235 S330 305 430 305 S540 310 590 355 S710 405 800 345 V420 H0Z" fill="#b98a4a"/>
+        <!-- árvores da cordilheira -->
+        <g fill="#2f5d3a"><circle cx="45" cy="165" r="30"/><circle cx="95" cy="155" r="36"/><circle cx="145" cy="175" r="27"/></g>
+        <g stroke="#5b3d22" stroke-width="7"><path d="M45 190v12M95 188v10M145 198v10"/></g>
+        <!-- capim do campo -->
+        <g id="capim" stroke="#5c8a3a" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M270 273l-6-20m6 20v-24m0 24l8-19M340 298l-7-20m7 20l1-25m-1 25l9-18M425 305l-6-22m6 22v-26m0 26l8-20M505 309l-7-19m7 19v-23m0 23l8-17"/>
+        </g>
+        <rect id="agua" x="0" y="300" width="800" height="200" fill="#2c7da0" opacity=".68"/>
+        <!-- fauna -->
+        <g class="bicho" id="peixes" fill="#F4B942">
+          <path d="M0 0q14-11 30 0q-16 11-30 0zm28 0l10-8v16z"/>
+          <path transform="translate(55 16)" d="M0 0q14-11 30 0q-16 11-30 0zm28 0l10-8v16z"/>
+        </g>
+        <g class="bicho" id="tuiuiu">
+          <path d="M0 0v30M10 0v30" stroke="#222" stroke-width="3"/>
+          <ellipse cx="5" cy="-10" rx="22" ry="14" fill="#fff"/>
+          <path d="M20 -15q12-20 6-32" stroke="#222" stroke-width="7" fill="none"/>
+          <path d="M25 -46l28 7" stroke="#222" stroke-width="5"/><circle cx="23" cy="-24" r="5" fill="#c0392b"/>
+        </g>
+        <g class="bicho" id="jacare" fill="#3d4f2c">
+          <path d="M0 0q40-20 85-4l45 3v9l-48 2q-45 6-82-10z"/><circle cx="92" cy="-9" r="5"/>
+        </g>
+        <g class="bicho" id="capivara" fill="#8a5a33">
+          <ellipse cx="0" cy="0" rx="30" ry="18"/><rect x="17" y="-24" width="27" height="21" rx="9"/>
+          <path d="M-17 13v14M14 13v14" stroke="#8a5a33" stroke-width="7"/><circle cx="35" cy="-17" r="2.5" fill="#222"/>
+        </g>
+      </svg>
+      <p class="legenda">Esquema didático, sem escala. O calendário varia entre o norte e o sul da planície.</p>
+    </div>
+
+    <div class="controles">
+      <label for="mes">Mês: <output id="mes-nome">Janeiro</output></label>
+      <input id="mes" type="range" min="0" max="11" value="0">
+      <div class="meses" aria-hidden="true"><span>Jan</span><span>Abr</span><span>Jul</span><span>Out</span><span>Dez</span></div>
+      <div class="botoes">
+        <button id="tocar" class="botao">Tocar</button>
+        <button id="sem-cheia" class="botao contorno" aria-pressed="false">Simular ano sem cheia</button>
+      </div>
+    </div>
+    <div class="ficha" aria-live="polite">
+      <h3 id="fase"></h3>
+      <p id="fase-texto"></p>
+      <p><strong>Fauna:</strong> <span id="fase-fauna"></span></p>
+      <p><strong>Duração do dia (19° S):</strong> <span id="fotoperiodo"></span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. GEOGRAFIA ===== -->
+<section id="geografia" class="secao">
+  <div class="largura duas">
+    <div>
+      <h2>Onde fica</h2>
+      <p>O Pantanal ocupa o centro da América do Sul, na Bacia do Alto Paraguai. No Brasil está em <strong>Mato Grosso do Sul (cerca de 65%)</strong> e <strong>Mato Grosso (35%)</strong>, e se estende para a Bolívia e o Paraguai. <a href="#r1">[1]</a></p>
+      <div class="barra" role="img" aria-label="Divisão do Pantanal: Brasil 78%, Bolívia 18%, Paraguai 4%">
+        <span style="flex:78">Brasil 78%</span><span style="flex:18">BO 18%</span><span style="flex:4"></span>
+      </div>
+      <p class="legenda">Brasil 78% · Bolívia 18% · Paraguai 4% <a href="#r21">[21]</a></p>
+      <h3>E no mundo?</h3>
+      <p>Áreas que inundam periodicamente aparecem em vários continentes: as várzeas e igapós da Amazônia, os Llanos (Venezuela e Colômbia), o delta do Okavango (Botsuana), o Sudd (Sudão do Sul), o lago Tonle Sap (Camboja) e as planícies de Kakadu (Austrália).</p>
+    </div>
+    <!-- PLACEHOLDER: troque por <img src="assets/mapa.png" alt="Mapa do Pantanal no Brasil, Bolívia e Paraguai"> -->
+    <figure>
+      <div class="ph alto"><b>Mapa ilustrativo</b><span>América do Sul com destaque para o Pantanal e zoom em MT e MS, com o rio Paraguai, Cuiabá, Cáceres e Corumbá.</span><code>assets/mapa.png</code></div>
+      <figcaption>Fontes sugeridas: IBGE (mapa de biomas), MapBiomas, ou mapa próprio no QGIS.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 3. FITOFISIONOMIA ===== -->
+<section id="paisagem" class="secao areia">
+  <div class="largura">
+    <h2>Um mosaico de paisagens</h2>
+    <p class="lead">Poucos metros de desnível mudam tudo: o que fica alto vira mata, o que fica baixo vira campo ou lagoa. Pesquisadores já descreveram dezenas de macro-habitats (77, na classificação citada em <a href="#r8">[8]</a>). Toque em cada ambiente.</p>
+    <div class="abas" data-abas>
+      <div role="tablist" aria-label="Ambientes">
+        <button role="tab">Cordilheiras e capões</button>
+        <button role="tab">Campos inundáveis</button>
+        <button role="tab">Baías e salinas</button>
+        <button role="tab">Corixos e vazantes</button>
+        <button role="tab">Formações típicas</button>
+      </div>
+      <div role="tabpanel"><h3>As “ilhas” secas</h3><p><strong>Cordilheiras</strong> são cordões arenosos um pouco mais altos (cerca de 1 a 4 m acima das baixadas), quase sempre livres de inundação e cobertos por cerradão ou mata semidecídua. <strong>Capões</strong> são manchas de mata, em geral arredondadas. Na cheia, viram refúgio. <a href="#r9">[9]</a></p></div>
+      <div role="tabpanel"><h3>A maior parte do cenário</h3><p>Dominados por gramíneas e ciperáceas, alagam na cheia e rebrotam na vazante. Servem de pasto a herbívoros nativos e ao gado.</p></div>
+      <div role="tabpanel"><h3>Lagoas</h3><p><strong>Baías</strong> são lagoas, permanentes ou temporárias, com plantas aquáticas. <strong>Salinas</strong> têm água salobra, sem ligação superficial com outras águas, e são típicas da Nhecolândia. <a href="#r9">[9]</a></p></div>
+      <div role="tabpanel"><h3>Os caminhos da água</h3><p><strong>Corixos</strong> são canais que ligam baías e rios, geralmente com leito definido. <strong>Vazantes</strong> são depressões largas e rasas por onde a água escoa na cheia.</p></div>
+      <div role="tabpanel"><h3>Matas com “nome e sobrenome”</h3><p><strong>Cambarazal</strong>: floresta alagável dominada pelo cambará (<i>Vochysia divergens</i>). <strong>Paratudal</strong>: savana de paratudo (<i>Tabebuia aurea</i>). <strong>Carandazal</strong>: palmeiral de carandá (<i>Copernicia alba</i>). Há ainda matas ciliares. <a href="#r10">[10]</a></p></div>
+    </div>
+    <!-- PLACEHOLDER: troque por <img src="assets/mosaico.jpg" alt="Vista aérea do mosaico de paisagens"> -->
+    <figure>
+      <div class="ph"><b>Foto aérea do mosaico</b><span>Cordilheiras, baías e campos vistos de cima (ou um perfil topográfico desenhado).</span><code>assets/mosaico.jpg</code></div>
+      <figcaption>Fontes sugeridas: Wikimedia Commons (conferir licença), acervo ICMBio ou Embrapa Pantanal (pedir autorização).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 4. FATORES ===== -->
+<section id="fatores" class="secao">
+  <div class="largura">
+    <h2>O que controla o sistema</h2>
+    <div class="destaque">
+      <h3>O pulso de inundação</h3>
+      <p>Pelo conceito proposto por Junk e colegas <a href="#r2">[2]</a>, a cheia periódica é o principal motor das planícies inundáveis: ela conecta rios, lagoas e campos e redistribui nutrientes, sementes e peixes. No Pantanal, o declive é mínimo (poucos centímetros por quilômetro) e a onda de cheia pode levar até seis meses para atravessar a planície. <a href="#r3">[3]</a> <a href="#r11">[11]</a></p>
+    </div>
+    <div class="grade">
+      <article class="cartao"><h3>Chuva e umidade</h3><p>Clima tropical com verão chuvoso e inverno seco, em torno de 800 a 1.400 mm de chuva por ano. A umidade do ar e do solo cai muito no fim da seca. <a href="#r12">[12]</a></p></article>
+      <article class="cartao"><h3>Temperatura</h3><p>Média anual perto de 25 °C, com máximas que passam de 40 °C. Frentes frias e geadas podem ocorrer no inverno. <a href="#r12">[12]</a> <a href="#r7">[7]</a></p></article>
+      <article class="cartao"><h3>Luz</h3><p>Nos campos abertos há muita radiação. Na água, sedimentos e plantas flutuantes reduzem a luz disponível para algas e plantas submersas.</p></article>
+      <article class="cartao"><h3>Fotoperíodo</h3><p>A 19° S, o dia vai de cerca de 11 h em junho a 13,3 h em dezembro (cálculo astronômico). É um sinal sazonal que, junto com chuva e temperatura, pode influenciar floração e reprodução.</p></article>
+      <article class="cartao"><h3>Solos</h3><p>Predomínio de Planossolos, além de Espodossolos, Plintossolos, Gleissolos e Vertissolos, entre outros. Há de areias muito permeáveis a argilas que retêm água. <a href="#r13">[13]</a></p></article>
+      <article class="cartao"><h3>Fogo</h3><p>Na seca, a biomassa acumulada na cheia vira combustível. O fogo pode ocorrer na paisagem, mas secas longas e ignições humanas o tornam muito mais destrutivo. <a href="#r5">[5]</a></p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. COMUNIDADES ===== -->
+<section id="vida" class="secao areia">
+  <div class="largura">
+    <h2>Quem vive aqui</h2>
+    <p class="lead">A marca do Pantanal é a <strong>abundância</strong>: populações grandes e fáceis de ver, mas poucas espécies exclusivas (baixo endemismo). Além das plantas, aves e peixes, há cerca de 150 mamíferos, 130 répteis e 50 anfíbios. <a href="#r8">[8]</a></p>
+    <div class="filtros" role="group" aria-label="Filtrar espécies">
+      <button data-filtro="todos" aria-pressed="true">Todos</button>
+      <button data-filtro="fauna" aria-pressed="false">Fauna</button>
+      <button data-filtro="flora" aria-pressed="false">Flora</button>
+    </div>
+    <p class="legenda">Toque em um cartão para ver como a espécie lida com cheia e seca. As fotos entram no lugar dos quadros tracejados.</p>
+    <div class="grade" id="especies"></div>
+
+    <h3>Dominância e variação ao longo do ano</h3>
+    <div class="grade">
+      <article class="cartao"><h3>Quem domina</h3><p>Gramíneas e outras ervas nos campos; o cambará em trechos onde forma florestas quase puras. Entre os animais mais visíveis estão jacarés, capivaras e aves aquáticas.</p></article>
+      <article class="cartao"><h3>Na enchente e cheia</h3><p>Plantas aquáticas se expandem e peixes se espalham pelos campos para se alimentar. No início da cheia, a decomposição pode reduzir o oxigênio da água e matar peixes (a “dequada”).</p></article>
+      <article class="cartao"><h3>Na vazante e seca</h3><p>Peixes ficam concentrados em baías e atraem aves e jacarés. Muitos peixes sobem os rios para se reproduzir (piracema) no começo das chuvas seguintes.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. CONSERVAÇÃO ===== -->
+<section id="conservacao" class="secao">
+  <div class="largura">
+    <h2>Como está o Pantanal hoje</h2>
+    <p class="lead">Dados reunidos em dezembro de 2026. A planície segue mais seca: houve cheia forte em trechos do sul no fim do ano, mas isso ainda não significa a volta do regime de cheias. <a href="#r14">[14]</a></p>
+
+    <div class="duas">
+      <figure class="grafico">
+        <h3>Superfície de água (mil hectares)</h3>
+        <ul>
+          <li><span>Média 1985–2025</span><i style="--v:100%"></i><b>1.560</b></li>
+          <li><span>2024</span><i style="--v:32.4%"></i><b>506</b></li>
+          <li><span>2025</span><i style="--v:43.5%"></i><b>679</b></li>
+        </ul>
+        <figcaption>2025 ficou 56% abaixo da média. <a href="#r4">[4]</a></figcaption>
+      </figure>
+      <figure class="grafico fogo">
+        <h3>Área queimada, jan–nov (mil hectares)</h3>
+        <ul>
+          <li><span>2020</span><i style="--v:100%"></i><b>≈3.900</b></li>
+          <li><span>2026</span><i style="--v:3.9%"></i><b>≈153</b></li>
+        </ul>
+        <figcaption>Fontes e métodos diferentes: 2020 <a href="#r5">[5]</a>; 2026, LASA/UFRJ <a href="#r15">[15]</a>. Um ano com menos fogo não elimina o risco.</figcaption>
+      </figure>
+    </div>
+
+    <div class="abas" data-abas>
+      <div role="tablist" aria-label="Conservação">
+        <button role="tab">Queimadas</button>
+        <button role="tab">Água e clima</button>
+        <button role="tab">Desmatamento</button>
+        <button role="tab">Assoreamento e barragens</button>
+        <button role="tab">Futuro</button>
+      </div>
+      <div role="tabpanel"><h3>A marca de 2020</h3><p>Os incêndios de 2020 mataram diretamente cerca de <strong>17 milhões de vertebrados</strong> (estimativa). <a href="#r5">[5]</a> Em 2026, até novembro, a área queimada foi a terceira menor desde 2012. <a href="#r15">[15]</a></p></div>
+      <div role="tabpanel"><h3>Menos cheia</h3><p>A área alagada média caiu de 5,99 milhões de hectares (1985–1994) para 2,79 milhões (2015–2025), queda de 53%. <a href="#r16">[16]</a> Um estudo atribui cerca de 96% da variação do escoamento ao clima (chuva e evaporação potencial), com o uso da terra em papel secundário, mas relevante. <a href="#r3">[3]</a></p><p>Em 2026, o rio Paraguai não passou de 2,54 m em Ladário (dado de fim de dezembro), apesar de cheia forte em Porto Murtinho. <a href="#r14">[14]</a></p></div>
+      <div role="tabpanel"><h3>Queda recente, pressão acumulada</h3><p>O PRODES registrou 291 km² desmatados entre agosto de 2024 e julho de 2025, 65% menos que no período anterior. <a href="#r6">[6]</a> No longo prazo, florestas e savanas passaram de 57% para 40% da área analisada da Bacia do Alto Paraguai e as pastagens de 18% para 34% (1985–2021). <a href="#r3">[3]</a></p></div>
+      <div role="tabpanel"><h3>O que vem do planalto</h3><p>Erosão nas nascentes leva sedimentos à planície e entope rios. O Taquari é o caso mais conhecido de <strong>assoreamento</strong>. Hidrelétricas, pequenas centrais (PCHs) e obras de hidrovia podem alterar o ritmo da água. <a href="#r8">[8]</a></p></div>
+      <div role="tabpanel"><h3>Projeções (não são certezas)</h3><p>Em cenários de altas emissões, modelos indicam aquecimento de 2 a 3 °C até 2040 e de até cerca de 6 °C até 2100, com 30% a 40% menos chuva no inverno. <a href="#r7">[7]</a> A incerteza é maior para a chuva que para a temperatura.</p></div>
+    </div>
+
+    <h3>O que está sendo feito</h3>
+    <div class="grade">
+      <article class="cartao"><h3>Lei do Pantanal</h3><p>A Lei nº 15.228/2025 trata do uso, conservação, proteção e recuperação do bioma. <a href="#r17">[17]</a></p></article>
+      <article class="cartao"><h3>Mais áreas protegidas</h3><p>Em março de 2026, na COP15 de Espécies Migratórias em Campo Grande, decretos ampliaram o Parque Nacional do Pantanal Mato-Grossense e a Estação Ecológica de Taiamã em 104 mil hectares. Há projeto no Congresso para suspender a ampliação de Taiamã. <a href="#r18">[18]</a> <a href="#r19">[19]</a></p></article>
+      <article class="cartao"><h3>Brigadas e restauração</h3><p>Brigadas comunitárias e indígenas previnem e combatem o fogo; projetos recuperam nascentes e matas nas cabeceiras. <a href="#r20">[20]</a></p></article>
+      <article class="cartao"><h3>E você?</h3><p>Apoie brigadas e organizações locais, escolha produtos de origem rastreável, pratique turismo responsável e denuncie focos de incêndio (193).</p></article>
+    </div>
+    <p>Cerca de 94% do Pantanal é ocupado por propriedades privadas: conservar depende também de quem vive e produz ali. <a href="#r21">[21]</a></p>
+  </div>
+</section>
+
+<!-- ===== 7. REFERÊNCIAS ===== -->
+<section id="fontes" class="secao areia">
+  <div class="largura">
+    <h2>Fontes e referências</h2>
+    <p>Acesso em: 30 dez. 2026.</p>
+    <ol class="refs">
+      <li id="r1">TOMAS, W. M. et al. Sustainability agenda for the Pantanal wetland. <i>Tropical Conservation Science</i>, v. 12, p. 1-30, 2019. <a href="https://doi.org/10.1177/1940082919872634">doi:10.1177/1940082919872634</a></li>
+      <li id="r2">JUNK, W. J.; BAYLEY, P. B.; SPARKS, R. E. The flood pulse concept in river-floodplain systems. <i>Canadian Special Publication of Fisheries and Aquatic Sciences</i>, v. 106, p. 110-127, 1989.</li>
+      <li id="r3">CABALLERO, C. B. et al. Decadal hydroclimatic changes in the Pantanal, the world’s largest tropical wetland. <i>Scientific Reports</i>, v. 15, 17675, 2025. <a href="https://doi.org/10.1038/s41598-025-01980-6">doi:10.1038/s41598-025-01980-6</a></li>
+      <li id="r4">MAPBIOMAS. Amazônia recupera superfície de água após dois anos de seca severa. 16 jun. 2026. <a href="https://mapbiomas.org/blog/2026/06/16/amazonia-recupera-superficie-de-agua-apos-dois-anos-de-seca-severa/">Disponível online</a></li>
+      <li id="r5">TOMAS, W. M. et al. Distance sampling surveys reveal 17 million vertebrates directly killed by the 2020’s wildfires in the Pantanal, Brazil. <i>Scientific Reports</i>, v. 11, 2021. <a href="https://doi.org/10.1038/s41598-021-02844-5">doi:10.1038/s41598-021-02844-5</a></li>
+      <li id="r6">PANTANAL reduz desmatamento em 65% e Cerrado tem queda de 11,5% (dados PRODES/INPE). <i>Campo Grande News</i>, 2026. <a href="https://www.campograndenews.com.br/meio-ambiente/pantanal-reduz-desmatamento-em-65-e-cerrado-tem-queda-de-11-5">Disponível online</a></li>
+      <li id="r7">AGÊNCIA FAPESP. Pantanal pode ter temperaturas elevadas em 7 °C até 2100, indica estudo. 2016. <a href="https://agencia.fapesp.br/pantanal_pode_ter_temperaturas_elevadas_em_7_c_ate_2100_indica_estudo/22994">Disponível online</a></li>
+      <li id="r8">VICENTE, J. P. Santuário da biodiversidade brasileira, Pantanal sofre com a ação humana. <i>National Geographic Brasil</i>. <a href="https://www.nationalgeographicbrasil.com/natgeo-ilustra/pantanal">Disponível online</a></li>
+      <li id="r9">CARDOSO, E. L. et al. <i>Atributos físicos do solo sob diferentes fitofisionomias na sub-região da Nhecolândia</i>. Corumbá: Embrapa Pantanal, 2010. <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/880121/1/BP99.pdf">PDF</a></li>
+      <li id="r10">DOMINANT phytophysiognomies in part of the Nabileque and Miranda sub-regions, south of the Pantanal wetland. Embrapa. <a href="https://oasisbr.ibict.br/vufind/Record/EMBRAPA-4_07c3b2d593d1140cd0b92b40751d43f4">Registro</a></li>
+      <li id="r11">FITOSSOCIOLOGIA e estrutura de cerradão no Pantanal. Embrapa, 2001. <a href="https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1174239/1/Fitossociologia-estrutura-cerradao-2001.pdf">PDF</a></li>
+      <li id="r12">POTT, A. <i>Pastagens das sub-regiões dos Paiaguás e da Nhecolândia do Pantanal Mato-Grossense</i>. Corumbá: Embrapa, 1982. (Circular Técnica, 10). <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/787709/1/CT10.pdf">PDF</a></li>
+      <li id="r13">SOLOS da paisagem do Pantanal brasileiro: adequação para o atual sistema de classificação. In: SIMPÓSIO DE GEOTECNOLOGIAS NO PANTANAL, 1., 2006, Campo Grande. <a href="https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/9407/1/APSolosSoaresGeopantanal2006.pdf">PDF</a></li>
+      <li id="r14">INUNDAÇÕES em MS não bastam para devolver ao Pantanal seu regime de cheias (dados SGB). <i>Campo Grande News</i>, dez. 2026. <a href="https://www.campograndenews.com.br/meio-ambiente/inundacoes-em-ms-nao-bastam-para-devolver-ao-pantanal-seu-regime-de-cheias">Disponível online</a></li>
+      <li id="r15">CHUVAS acima da média reduzem incêndios no Pantanal em 2026 (dados LASA/UFRJ). <i>Brasil em Folhas</i>, nov. 2026. <a href="https://brasilemfolhas.com.br/2026/11/chuvas-acima-da-media-reduzem-incendios-no-pantanal-em-2026/">Disponível online</a></li>
+      <li id="r16">ÁREAS de nascentes do Pantanal perdem 48% de florestas e savanas em MS (MapBiomas, Coleção 11). <i>Campo Grande News</i>, 2026. <a href="https://www.campograndenews.com.br/meio-ambiente/areas-de-nascentes-do-pantanal-perdem-48-de-florestas-e-savanas-em-ms">Disponível online</a></li>
+      <li id="r17">BRASIL. Lei nº 15.228, de 30 de setembro de 2025. <a href="https://www2.camara.leg.br/legin/fed/lei/2025/lei-15228-30-setembro-2025-798052-publicacaooriginal-176575-pl.html">Texto oficial</a></li>
+      <li id="r18">FUNBIO. Ampliações do Parque Nacional do Pantanal Matogrossense e da Estação Ecológica de Taiamã. 2026. <a href="https://www.funbio.org.br/ampliacoes-do-parque-nacional-do-pantanal-matogrossense-e-da-estacao-ecologica-de-taiama-sao-anunciadas-na-cop15-da-convencao-sobre-a-conservacao-de-especies-migratorias-de-animais-silvestres-cms/">Disponível online</a></li>
+      <li id="r19">CÂMARA DOS DEPUTADOS. Câmara aprova urgência para projeto que susta ampliação de reserva no Pantanal. 2026. <a href="https://www.camara.leg.br/noticias/1291944-camara-aprova-urgencia-para-projeto-que-susta-ampliacao-de-reserva-no-pantanal/">Disponível online</a></li>
+      <li id="r20">PROJETO Do Solo ao Futuro: conservação no Pantanal (Instituto Homem Pantaneiro). <i>A Crítica</i>, 2026. <a href="https://acritica.net/agro/projeto-do-solo-ao-futuro-conservacao-pantanal-serra-da-bodoquena/">Disponível online</a></li>
+      <li id="r21">ARTIGO sobre princípios para a conservação do Pantanal. UCL Discovery. <a href="https://discovery.ucl.ac.uk/10197668/1/EIGHT%20PRINCIPLES%20PANTANAL.pdf">PDF</a></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <p>Trabalho acadêmico de divulgação científica · <strong>[Disciplina · Instituição · Autores · 2026]</strong></p>
+  <p><a href="#inicio">Voltar ao topo</a></p>
+</footer>
+</body>
+</html>
